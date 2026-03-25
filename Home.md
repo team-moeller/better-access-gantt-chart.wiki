@@ -7,3 +7,7 @@ CDN: [https://cdnjs.com/libraries/frappe-gantt](https://cdnjs.com/libraries/frap
 How to build a Gantt Chart in JavaScript with Frappe Gantt
 
 [https://blog.logrocket.com/gantt-chart-javascript-frappe-gantt/](https://blog.logrocket.com/gantt-chart-javascript-frappe-gantt/)
+
+Vergleich von Bryntum:
+
+[https://bryntum.com/blog/creating-a-gantt-chart-with-frappe-gantt/](https://bryntum.com/blog/creating-a-gantt-chart-with-frappe-gantt/)
