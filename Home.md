@@ -1,19 +1,27 @@
 Welcome to the better-access-gantt-chart wiki!
 
-GitHub Project: [https://github.com/frappe/gantt](https://github.com/frappe/gantt)
+### GitHub Project: 
+[https://github.com/frappe/gantt](https://github.com/frappe/gantt)
 
-CDN: [https://cdnjs.com/libraries/frappe-gantt](https://cdnjs.com/libraries/frappe-gantt)
+### CDN: 
+[https://cdnjs.com/libraries/frappe-gantt](https://cdnjs.com/libraries/frappe-gantt)
 
-How to build a Gantt Chart in JavaScript with Frappe Gantt
+### How to build a Gantt Chart in JavaScript with Frappe Gantt
 
 [https://blog.logrocket.com/gantt-chart-javascript-frappe-gantt/](https://blog.logrocket.com/gantt-chart-javascript-frappe-gantt/)
 
-Vergleich von Bryntum:
+### Comparison by Bryntum:
 
 [https://bryntum.com/blog/creating-a-gantt-chart-with-frappe-gantt/](https://bryntum.com/blog/creating-a-gantt-chart-with-frappe-gantt/)
 
+### Sample project:
 
-How to react on date changes (this could be the entry point to bring these changes to Access)
+List of view_modes
+let AllModes = [QuarterDay, HalfDay, Day, Week, Month, Year];
+
+[https://codesandbox.io/p/sandbox/using-frappe-gantt-chart-to-build-gantt-charts-in-javascript-539ne0?file=%2Fsrc%2Fscript.js%3A103%2C2](https://codesandbox.io/p/sandbox/using-frappe-gantt-chart-to-build-gantt-charts-in-javascript-539ne0?file=%2Fsrc%2Fscript.js%3A103%2C2)
+
+### How to react on date changes (this could be the entry point to bring these changes to Access)
 You’ll now be able to add new tasks to your Gantt chart. However, there’s a problem with updating the Gantt chart state. Try changing the date of a task by dragging or resizing it and then add a new task. After the new task is added, the task date changes back to its original value. To fix this, we’ll use two event listeners provided by Frappe Gantt: on_date_change and on_progress_change. First, import our date formatting function:
 ````
 import { createFormattedDateFromStr } from "./utils/dateFunctions.js";
