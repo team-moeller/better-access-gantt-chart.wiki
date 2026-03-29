@@ -8,7 +8,7 @@ The following table contains the properties delivered by Frappe
 
 A/B | Issue | Option | Description | Possible Values | Default
 -- | -- | -- | -- | -- | --
- A | n/A | arrow_curve | Curve radius of arrows connecting dependencies. | Any positive integer. | 5
+ A | #9 | arrow_curve | Curve radius of arrows connecting dependencies. | Any positive integer. | 5
  B | n/A | auto_move_label | Move task labels when user scrolls horizontally. | true, false | false
  A | n/A | bar_corner_radius | Radius of the task bar corners (in pixels). | Any positive integer. | 3
  A | n/A | bar_height | Height of task bars (in pixels). | Any positive integer. | 30
