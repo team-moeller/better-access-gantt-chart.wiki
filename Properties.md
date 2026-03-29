@@ -10,10 +10,10 @@ A/B | Issue | Option | Description | Possible Values | Default
 -- | -- | -- | -- | -- | --
  A | #9 | arrow_curve | Curve radius of arrows connecting dependencies. | Any positive integer. | 5
  B | n/A | auto_move_label | Move task labels when user scrolls horizontally. | true, false | false
- A | n/A | bar_corner_radius | Radius of the task bar corners (in pixels). | Any positive integer. | 3
- A | n/A | bar_height | Height of task bars (in pixels). | Any positive integer. | 30
- A | n/A | container_height | Height of the container. | auto - dynamic container height to fit all tasks - or any positive integer (for pixels). | auto
- A | n/A | column_width | Width of each column in the timeline. | Any positive integer. | 45
+ A | #10 | bar_corner_radius | Radius of the task bar corners (in pixels). | Any positive integer. | 3
+ A | #11 | bar_height | Height of task bars (in pixels). | Any positive integer. | 30
+ A | #12 | container_height | Height of the container. | auto - dynamic container height to fit all tasks - or any positive integer (for pixels). | auto
+ A | #13 | column_width | Width of each column in the timeline. | Any positive integer. | 45
  N | n/A | date_format | Format for displaying dates. | Any valid JS date format string. | YYYY-MM-DD
  A | n/A | upper_header_height | Height of the upper header in the timeline (in pixels). | Any positive integer. | 45
  A | n/A | lower_header_height | Height of the lower header in the timeline (in pixels). | Any positive integer. | 30
