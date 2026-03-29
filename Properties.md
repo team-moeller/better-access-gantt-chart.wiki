@@ -1,9 +1,10 @@
 The following table contains the properties delivered by Frappe
 
-Legend:  
-A: Apperance  
-B: Behavior  
-N: None of them  
+**Legend** 
+* A: Apperance  
+* B: Behavior  
+* N: None of them  
+  
 
 A/B | Issue | Option | Description | Possible Values | Default
 -- | -- | -- | -- | -- | --
