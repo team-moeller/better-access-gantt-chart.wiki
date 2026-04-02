@@ -13,7 +13,7 @@ A/B | Issue | Option | Description | Possible Values | Default
  A | #10 | bar_corner_radius | Radius of the task bar corners (in pixels). | Any positive integer. | 3
  A | #11 | bar_height | Height of task bars (in pixels). | Any positive integer. | 30
  A | #12 | container_height | Height of the container. | auto - dynamic container height to fit all tasks - or any positive integer (for pixels). | auto
- A | #13 | ~~column_width~~ | ~~Width of each column in the timeline.~~ | ~~Any positive integer.~~ | ~~45~~
+ A | :white_check_mark: | ~~column_width~~ | ~~Width of each column in the timeline.~~ | ~~Any positive integer.~~ | ~~45~~
  N | n/A | date_format | Format for displaying dates. | Any valid JS date format string. | YYYY-MM-DD
  A | n/A | upper_header_height | Height of the upper header in the timeline (in pixels). | Any positive integer. | 45
  A | n/A | lower_header_height | Height of the lower header in the timeline (in pixels). | Any positive integer. | 30
@@ -22,7 +22,7 @@ A/B | Issue | Option | Description | Possible Values | Default
  A | n/A | holidays | Highlighted holidays on the timeline. | Object mapping CSS colors to holiday types. Types can either be a) 'weekend', or b) array of strings or date objects or objects in the format {date: ..., label: ...} | { 'var(--g-weekend-highlight-color)': 'weekend' }
  N | n/A | is_weekend | Determines whether a day is a weekend | Function | (d) => d.getDay() === 0 \|\| d.getDay() === 6
  A | n/A | ignore | Ignored areas in the rendering | weekend or Array of strings or date objects (weekend can be present to the array also). | []
- A | #7 | ~~language~~ | ~~Language for localization.~~ | ~~ISO 639-1 codes like en, fr, es.~~ | ~~en~~
+ A | :white_check_mark: | ~~language~~ | ~~Language for localization.~~ | ~~ISO 639-1 codes like en, fr, es.~~ | ~~en~~
  A | n/A | lines | Determines which grid lines to display. | none for no lines, vertical for only vertical lines, horizontal for only horizontal lines, both for complete grid. | both
  B | n/A | move_dependencies | Whether moving a task automatically moves its dependencies. | true, false | true
  A | n/A | padding | Padding around task bars (in pixels). | Any positive integer. | 18
@@ -33,5 +33,5 @@ A/B | Issue | Option | Description | Possible Values | Default
  B | n/A | scroll_to | Determines the starting point when chart is rendered. | today, start, end, or a date string. | today
  A | n/A | show_expected_progress | Shows expected progress for tasks. | true, false | false
  A | n/A | today_button | Adds a button to navigate to today’s date. | true, false | true
- A | #6 | ~~view_mode~~ | ~~The initial view mode of the Gantt chart.~~ | ~~Day, Week, Month, Year~~ | ~~Day~~
+ A | :white_check_mark: | ~~view_mode~~ | ~~The initial view mode of the Gantt chart.~~ | ~~Day, Week, Month, Year~~ | ~~Day~~
  B | n/A | view_mode_select | Allows selecting the view mode from a dropdown. | true, false | false
