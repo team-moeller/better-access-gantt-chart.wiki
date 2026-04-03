@@ -16,7 +16,7 @@ A/B | Issue | Option | Description | Possible Values | Default
  A | :white_check_mark: | ~~column_width~~ | ~~Width of each column in the timeline.~~ | ~~Any positive integer.~~ | ~~45~~
  N | n/A | date_format | Format for displaying dates. | Any valid JS date format string. | YYYY-MM-DD
  A | #16 | upper_header_height | Height of the upper header in the timeline (in pixels). | Any positive integer. | 45
- A | n/A | lower_header_height | Height of the lower header in the timeline (in pixels). | Any positive integer. | 30
+ A | #17 | lower_header_height | Height of the lower header in the timeline (in pixels). | Any positive integer. | 30
  B | n/A | snap_at | Snap tasks at particular intervel while resizing or dragging. | Any interval (see below) | 1d
  B | n/A | infinite_padding | Whether to extend timeline infinitely when user scrolls. | true, false | true
  A | n/A | holidays | Highlighted holidays on the timeline. | Object mapping CSS colors to holiday types. Types can either be a) 'weekend', or b) array of strings or date objects or objects in the format {date: ..., label: ...} | { 'var(--g-weekend-highlight-color)': 'weekend' }
