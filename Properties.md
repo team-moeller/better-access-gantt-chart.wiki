@@ -23,7 +23,7 @@ A/B | Issue | Option | Description | Possible Values | Default
  N | n/A | is_weekend | Determines whether a day is a weekend | Function | (d) => d.getDay() === 0 \|\| d.getDay() === 6
  A | n/A | ignore | Ignored areas in the rendering | weekend or Array of strings or date objects (weekend can be present to the array also). | []
  A | :white_check_mark: | ~~language~~ | ~~Language for localization.~~ | ~~ISO 639-1 codes like en, fr, es.~~ | ~~en~~
- A | n/A | lines | Determines which grid lines to display. | none for no lines, vertical for only vertical lines, horizontal for only horizontal lines, both for complete grid. | both
+ A | #18 | lines | Determines which grid lines to display. | none for no lines, vertical for only vertical lines, horizontal for only horizontal lines, both for complete grid. | both
  B | n/A | move_dependencies | Whether moving a task automatically moves its dependencies. | true, false | true
  A | n/A | padding | Padding around task bars (in pixels). | Any positive integer. | 18
  B | n/A | popup_on | Event to trigger the popup display. | click or hover | click
