@@ -1,4 +1,4 @@
-Welcome to the better-access-gantt-chart wiki!
+Some Links regarding to Frappe Gantt Chart
 
 ### GitHub Project: 
 [https://github.com/frappe/gantt](https://github.com/frappe/gantt)
