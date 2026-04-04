@@ -25,7 +25,7 @@ A/B | Issue | Option | Description | Possible Values | Default
  A | :white_check_mark: | ~~language~~ | ~~Language for localization.~~ | ~~ISO 639-1 codes like en, fr, es.~~ | ~~en~~
  A | #18 | lines | Determines which grid lines to display. | none for no lines, vertical for only vertical lines, horizontal for only horizontal lines, both for complete grid. | both
  B | n/A | move_dependencies | Whether moving a task automatically moves its dependencies. | true, false | true
- A | n/A | padding | Padding around task bars (in pixels). | Any positive integer. | 18
+ A | #19 | padding | Padding around task bars (in pixels). | Any positive integer. | 18
  B | n/A | popup_on | Event to trigger the popup display. | click or hover | click
  B | n/A | readonly_progress | Disables editing task progress. | true, false | false
  B | n/A | readonly_dates | Disables editing task dates. | true, false | false
