@@ -14,6 +14,10 @@ Some Links regarding to Frappe Gantt Chart
 
 [https://bryntum.com/blog/creating-a-gantt-chart-with-frappe-gantt/](https://bryntum.com/blog/creating-a-gantt-chart-with-frappe-gantt/)
 
+### Deep wiki
+
+[https://deepwiki.com/frappe/gantt/6-usage-guide](https://deepwiki.com/frappe/gantt/6-usage-guide)
+
 ### Sample project:
 
 List of view_modes
