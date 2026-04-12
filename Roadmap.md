@@ -7,8 +7,8 @@ In addition to integrating the Frappe library, this includes displaying tasks fr
 ## 2: Appearance  
 In the second step, properties are added that allow controlling the visual appearance of the Gantt chart.
 
-## 3: Behavior  
-In the third step, properties are added that allow controlling the behavior of the Gantt chart.
+## 3: Interaction  
+In the third step, properties are added that allow controlling the interaction with the Gantt chart.
 
 ## 4: Interactivity  
 In the fourth step, interactivity between the Gantt chart and the Access database is introduced.
