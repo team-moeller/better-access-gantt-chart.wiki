@@ -32,6 +32,6 @@ A/B | Issue | Option | Description | Possible Values | Default
  I | n/A | readonly | Disables all editing features | true, false | false
  I | n/A | scroll_to | Determines the starting point when chart is rendered | today, start, end, or a date string. | today
  A | #20 | show_expected_progress | Shows expected progress for tasks | true, false | false
- A | :white_check_mark: | ~~today_button~~ | ~~Adds a button to navigate to today’s date~~ | ~~true, false~~ | ~~true~~
+ I | :white_check_mark: | ~~today_button~~ | ~~Adds a button to navigate to today’s date~~ | ~~true, false~~ | ~~true~~
  A | :white_check_mark: | ~~view_mode~~ | ~~The initial view mode of the Gantt chart~~ | ~~Day, Week, Month, Year~~ | ~~Day~~
  I | n/A | view_mode_select | Allows selecting the view mode from a dropdown | true, false | false
