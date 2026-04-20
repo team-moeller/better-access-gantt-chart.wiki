@@ -27,9 +27,9 @@ A/B | Issue | Option | Description | Possible Values | Default
  I | n/A | move_dependencies | Whether moving a task automatically moves its dependencies | true, false | true
  A | :white_check_mark: | ~~padding~~ | ~~Padding around task bars (in pixels)~~ | ~~Any positive integer~~ | ~~18~~
  I | n/A | popup_on | Event to trigger the popup display | click or hover | click
- I | #31 | readonly_progress | Disables editing task progress. | true, false | false
- I | #32 | readonly_dates | Disables editing task dates | true, false | false
- I | #33 | readonly | Disables all editing features | true, false | false
+ I | :white_check_mark: | ~~readonly_progress~~ | ~~Disables editing task progress.~~ | ~~true, false~~ | ~~false~~
+ I | :white_check_mark: | ~~readonly_dates~~ | ~~Disables editing task dates~~ | ~~true, false~~ | ~~false~~
+ I | :white_check_mark: | ~~readonly~~ | ~~Disables all editing features~~ | ~~true, false~~ | ~~false~~
  A | n/A | scroll_to | Determines the starting point when chart is rendered | today, start, end, or a date string. | today
  A | #20 | show_expected_progress | Shows expected progress for tasks | true, false | false
  I | :white_check_mark: | ~~today_button~~ | ~~Adds a button to navigate to today’s date~~ | ~~true, false~~ | ~~true~~
