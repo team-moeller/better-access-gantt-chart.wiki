@@ -9,7 +9,7 @@ The following table contains the properties delivered by Frappe
 A/B | Issue | Option | Description | Possible Values | Default
 -- | -- | -- | -- | -- | --
  A | :white_check_mark: | ~~arrow_curve~~ | ~~Curve radius of arrows connecting dependencies~~ | ~~Any positive integer~~ | ~~5~~
- I | n/A | auto_move_label | Move task labels when user scrolls horizontally. | true, false | false
+ I | #34 | auto_move_label | Move task labels when user scrolls horizontally. | true, false | false
  A | :white_check_mark:| ~~bar_corner_radius~~ | ~~Radius of the task bar corners (in pixels)~~ | ~~Any positive integer~~ | ~~3~~
  A | :white_check_mark: | ~~bar_height~~ | ~~Height of task bars (in pixels)~~ | ~~Any positive integer~~ | ~~30~~
  A | :white_check_mark: | ~~container_height~~ | ~~Height of the container~~ | ~~auto - dynamic container height to fit all tasks - or any positive integer (for pixels)~~ | ~~auto~~
