@@ -31,7 +31,7 @@ A/B | Issue | Option | Description | Possible Values | Default
  I | :white_check_mark: | ~~readonly_dates~~ | ~~Disables editing task dates~~ | ~~true, false~~ | ~~false~~
  I | :white_check_mark: | ~~readonly~~ | ~~Disables all editing features~~ | ~~true, false~~ | ~~false~~
  A | :white_check_mark: | ~~scroll_to~~ | ~~Determines the starting point when chart is rendered~~ | ~~today, start, end, or a date string~~ | ~~today~~
- A | #20 | show_expected_progress | Shows expected progress for tasks | true, false | false
+ A | :white_check_mark: | ~~show_expected_progress~~ | ~~Shows expected progress for tasks~~ | ~~true, false~~ | ~~false~~
  I | :white_check_mark: | ~~today_button~~ | ~~Adds a button to navigate to today’s date~~ | ~~true, false~~ | ~~true~~
  A | :white_check_mark: | ~~view_mode~~ | ~~The initial view mode of the Gantt chart~~ | ~~Day, Week, Month, Year~~ | ~~Day~~
  I | :white_check_mark: | ~~view_mode_select~~ | ~~Allows selecting the view mode from a dropdown~~ | ~~true, false~~ | ~~false~~
