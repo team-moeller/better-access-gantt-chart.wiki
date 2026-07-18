@@ -26,7 +26,7 @@ A/B | Issue | Option | Description | Possible Values | Default
  A | :white_check_mark: | ~~lines~~ | ~~Determines which grid lines to display.~~ | ~~none for no lines, vertical for only vertical lines, horizontal for only horizontal lines, both for complete grid.~~ | ~~both~~
  I | :white_check_mark: | ~~move_dependencies~~ | ~~Whether moving a task automatically moves its dependencies~~ | ~~true, false~~ | ~~true~~
  A | :white_check_mark: | ~~padding~~ | ~~Padding around task bars (in pixels)~~ | ~~Any positive integer~~ | ~~18~~
- I | #59 | popup_on | Event to trigger the popup display | click or hover | click
+ I | :white_check_mark: | ~~popup_on~~ | ~~Event to trigger the popup display~~ | ~~click or hover~~ | ~~click~~
  I | :white_check_mark: | ~~readonly_progress~~ | ~~Disables editing task progress.~~ | ~~true, false~~ | ~~false~~
  I | :white_check_mark: | ~~readonly_dates~~ | ~~Disables editing task dates~~ | ~~true, false~~ | ~~false~~
  I | :white_check_mark: | ~~readonly~~ | ~~Disables all editing features~~ | ~~true, false~~ | ~~false~~
